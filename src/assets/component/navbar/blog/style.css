@@ -1,0 +1,18 @@
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+}
+
+.card{
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    transition: transform 0.3s;
+}
+.total-container{
+    display: flex;
+}
